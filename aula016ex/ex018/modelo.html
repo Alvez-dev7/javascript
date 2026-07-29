@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modelo de exercicio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Analisador de números</h1>
+    </header>
+
+    <section>
+        <article>
+            <label for="txtnumero">Numero entre 1 e 100</label>
+            <input type="number" name="numero" id="txtnum">
+            <input type="button" value="Adicionar" id="botao-adicionar" onclick="adicionar()">
+        </article>
+        <article>
+            <select name="quadro" id="quadro" size="10" style="display: block;"></select>
+            <input type="button" value="Finalizar" id="botao-finalizar" onclick="finalizar()">
+            <div id="res">
+
+            </div>
+        </article>
+    </section>
+    <footer>
+            <p>Feito por <strong>Vitor</strong> para projeto de curso em video</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
